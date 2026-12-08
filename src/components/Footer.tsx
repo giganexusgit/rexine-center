@@ -15,8 +15,8 @@ export const Footer: React.FC = () => {
           {/* Column 1: Brand Info (2 cols width on lg) */}
           <div className="col-span-2 lg:col-span-2 space-y-4">
             <div>
-              <Link to="/" className="inline-block py-1">
-                <img src={logoWhite} alt="Rexine Centre" className="h-24" />
+              <Link to="/" className="inline-block">
+                <img src={logoWhite} alt="Rexine Centre" className="h-24 -mt-[22px] -mb-4" />
               </Link>
             </div>
 
@@ -25,14 +25,22 @@ export const Footer: React.FC = () => {
             </p>
 
             <div className="space-y-2 text-xs text-gray-300">
-              <div className="flex items-center gap-2">
+              <a
+                href="tel:+918104019890"
+                className="flex items-center gap-2 w-fit hover:text-white transition-colors"
+              >
                 <Phone className="w-3.5 h-3.5 text-[#C67C4E]" />
                 <span>+91 81040 19890</span>
-              </div>
-              <div className="flex items-center gap-2">
+              </a>
+              <a
+                href="https://mail.google.com/mail/?view=cm&fs=1&to=info@rexinecentre.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 w-fit hover:text-white transition-colors"
+              >
                 <Mail className="w-3.5 h-3.5 text-[#C67C4E]" />
                 <span>info@rexinecentre.com</span>
-              </div>
+              </a>
               <div className="flex items-start gap-2">
                 <MapPin className="w-3.5 h-3.5 text-[#C67C4E] mt-0.5 shrink-0" />
                 <span>B-21-4, Kismat Nagar, Maqsood Estate, CST Road, Kurla West, Mumbai, Maharashtra 400070, India</span>
