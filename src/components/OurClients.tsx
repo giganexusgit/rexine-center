@@ -62,26 +62,22 @@ export default function OurClients() {
   const marquee = [...clients, ...clients];
 
   return (
-    <section className=" bg-[#EDE8E3]/60">
-      <div className="mx-auto  ">
-        <div className="">
-          <div className="flex flex-col lg:flex-row items-center">
+    <section className="bg-[#EDE8E3]/60 py-10 sm:py-12">
+      <div className="mx-auto">
+        <div className="flex flex-col items-center">
 
-            {/* Left Header Box */}
-            <div className="w-full lg:w-[300px] px-8 py-8 sm:px-10 sm:py-10 border-b lg:border-b-0 lg:border-r border-gray-100 shrink-0">
-              <span className="text-xs font-button uppercase tracking-widest text-[#C67C4E] font-bold block mb-2">
-                Trusted Partners
-              </span>
-              <h2 className="text-3xl sm:text-[42px] font-bold leading-tight text-[#111]">
-                Our Clients
-              </h2>
-              {/* <p className="mt-3 text-[#666] leading-relaxed text-base sm:text-lg font-sans">
-                Trusted by leading businesses & OEM manufacturers across India.
-              </p> */}
-            </div>
+          {/* Centered Header Box */}
+          <div className="w-full max-w-3xl mx-auto px-6 pb-6 text-center">
+            <span className="text-xs font-button uppercase tracking-widest text-[#C67C4E] font-bold block mb-2">
+              Trusted Partners
+            </span>
+            <h2 className="text-3xl sm:text-[42px] font-bold leading-tight text-[#111]">
+              Our Clients
+            </h2>
+          </div>
 
-            {/* Right Infinite Marquee Container */}
-            <div className="relative flex-1 overflow-hidden py-8 w-full">
+          {/* Infinite Marquee Container */}
+          <div className="relative overflow-hidden py-4 w-full">
               {/* Fade Gradients */}
               {/* <div className="pointer-events-none absolute inset-y-0 left-0 w-16 sm:w-24 bg-gradient-to-r from-white to-transparent z-20" />
               <div className="pointer-events-none absolute inset-y-0 right-0 w-16 sm:w-24 bg-gradient-to-l from-white to-transparent z-20" /> */}
@@ -111,8 +107,6 @@ export default function OurClients() {
                   ))}
                 </div>
               </div>
-            </div>
-
           </div>
         </div>
       </div>

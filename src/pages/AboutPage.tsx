@@ -72,7 +72,10 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenEnquiry }) => {
               </div>
             </div>
           </div>
-      <OurClients />
+        </div>
+
+        <div className="mb-16">
+          <OurClients />
         </div>
 
         {/* Our Core Values & Certification Standards */}
